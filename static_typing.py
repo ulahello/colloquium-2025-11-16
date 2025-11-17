@@ -287,18 +287,6 @@ def cursed_generics(T: Any) -> Any:
 
     return MyList
 
-lst = cursed_generics(int)()
-lst.append(5)
-print(lst)
 
 
-
-
-
-
-"""
-Common pitfalls!
-"""
-
-TODO
 
