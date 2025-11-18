@@ -22,7 +22,7 @@ class MySequence[T]:
         return repr(self.ls)
 
     def __iter__(self) -> Iterator[T]:
-        return filter(lambda i: i[0] % 2 == 0, enumerate(self.ls))
+        return iter(self.ls)
 
 seq = MySequence(1, 2, 3)
 print(seq)

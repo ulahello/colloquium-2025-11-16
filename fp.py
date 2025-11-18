@@ -43,7 +43,7 @@ numbers, then pass them all through a quadratic function, then take the lowest.
 def do_it_all(lst: list[float]) -> float:
     pos = filter(lambda x: x > 0, lst)
     mapped = map(lambda x: (x**2) - (7 * x) + 6, pos)
-    return functools.reduce(lambda x, y: x if x <= y else y, mapped)
+    return functools.reduce(min, mapped)
 
 
 """
@@ -98,7 +98,7 @@ this cache approach works for other recursive problems where you can't do that.
 
 def fib_uncached(n: int):
     if n < 2:
-        return 1
+        return n
     return fib_uncached(n - 1) + fib_uncached(n - 2)
 
 
@@ -112,5 +112,18 @@ wrapping the function and doing a dictionary lookup for previous calls.
 @functools.cache
 def fib_cached(n: int):
     if n < 2:
-        return 1
+        return n
     return fib_cached(n - 1) + fib_cached(n - 2)
+
+from typing import Dict
+
+def fib_cached_manual(n: int, F: Dict[int, int]):
+    print(F)
+    if n in F:
+        return F[n]
+    if n < 2:
+        F[n] = n
+        return n
+    f = fib_cached_manual(n - 1, F) + fib_cached_manual(n - 2, F)
+    F[n] = f
+    return f
