@@ -1,0 +1,26 @@
+set, enum, namedtuple, any other rarer types
+FORMAT STRINGS!!!
+types and stuff
+match-case
+breakpoints, debugging
+Generators
+For example, impl iterable for BSTs is more easily expressible this way
+itertools, functools, map, filter, reduce, enumerate, zip, etc
+decorators
+walrus operator
+can put strings next to each other for auto-concat (“hi “ “tali”)
+args, kwargs, unpacking
+ternary operator
+AST
+argparse
+async (idr much though)
+multithreading library
+any other useful libraries to talk about?
+class vs instance methods/variables
+so so so many dunder methods https://docs.python.org/3/reference/datamodel.html#special-method-names
+repr, str, format
+getitem, setitem, len, iter, etc
+getattr, setattr, @property decorator
+hash
+eq, ge, ne, etc
+enter, exit, context manager and keyword with
